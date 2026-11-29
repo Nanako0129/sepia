@@ -154,6 +154,8 @@ Prose layer: none. Consulted 2026-09-03 with no statement about the model's own 
 
 Fewest fingerprints (3) — it sits at the centroid of AI narrative space, which *is* its tell: no distinctive choices at all. Corrections: it opens in medias res with in-action introductions by reflex (vary the entry), and never labels traits explicitly (allowed to). Mostly, apply the shared passes at full strength and make the rarity move count.
 
+Measured on Kimi K2.5. For Kimi K3, three frontier models asked to name the lab behind short stories, news and op-eds cited traits they also cite for Claude (dry wit, by all three; bookend endings and closing quotations, by one) far more often in its texts than in earlier Kimi releases' (K2, K2.5 and K2.6 were in the set; ledger `DESAI-ATTRIB-2026`). Read that as a reason to hold the K2.5 description above loosely for K3, not as a route to Claude's layer and not as cues to hunt in any role's text: the family still selects the layer (`SKILL.md` Routing), and nothing here infers a model from the prose.
+
 Prose layer: none. Consulted 2026-09-03 with no statement about the model's own writing: the Kimi platform's "Best Practices for Prompts" (generic prompt-engineering advice, no version named) and the Kimi-K2.5 model card (its default system prompt was removed in the 2026-01-29 changelog).
 
 ## Human fingerprints — the positive targets
