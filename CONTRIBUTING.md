@@ -102,7 +102,7 @@ Address requested changes on the same PR unless a maintainer explicitly asks for
 
 | Requirement | Acceptance |
 |---|---|
-| Locale | `README.zh-TW.md` uses Taiwan terminology; `README.zh-CN.md` uses Mainland Chinese terminology. Character conversion alone is not localization. |
+| Locale | `README.zh-TW.md` uses Taiwan terminology; `README.zh-CN.md` uses Mainland Chinese terminology; `README.ja.md` uses natural Japanese technical prose (です/ます). Character conversion or literal translation alone is not localization. |
 | Navigation | Every README links to every maintained language and marks its own language as current. |
 | Structure | Preserve all canonical sections, tables, warnings, and qualification language. |
 | Exact data | Preserve versions, numbers, commands, flags, URLs, paths, inline code, and Star History embed attributes. Never expose or rewrite credential values in review output. |

@@ -39,9 +39,10 @@ reviews:
     - path: "README*.md"
       instructions: |
         English is canonical; every maintained translation stays aligned with
-        it. Character conversion alone is not localization: README.zh-TW.md uses
-        Taiwan terminology and README.zh-CN.md uses Mainland Chinese
-        terminology.
+        it. Character conversion or literal translation alone is not
+        localization: README.zh-TW.md uses Taiwan terminology, README.zh-CN.md
+        uses Mainland Chinese terminology, and README.ja.md uses natural
+        Japanese technical prose (です/ます).
 
         Preserve exactly: versions, numbers, commands, flags, URLs, paths,
         inline code, and Star History embed attributes. Executable lines and
