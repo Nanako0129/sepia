@@ -6,7 +6,7 @@ Applies to every non-fiction domain (release notes, PR/issue replies, postmortem
 
 ## Read the venue first
 
-Before writing or editing, sample 2–3 recent human-written artifacts from the same venue — the repo's past release notes, the maintainer's recent replies, the team's last postmortem — and match their register, length norms, and formatting habits. Reinhart et al. report that instruction-tuned models favor an informationally dense, noun-heavy style and struggle to match genre-aligned variation (P). The venue corpus, not this skill, defines the target voice. When no corpus exists, the domain file's baseline applies.
+Before writing or editing, sample 2–3 recent human-written artifacts from the same venue — the repo's past release notes, the maintainer's recent replies, the team's last postmortem — and match their register, length norms, and formatting habits. Reinhart et al. report that instruction-tuned models favor an informationally dense, noun-heavy style and struggle to match genre-aligned variation (P). A rewriting study saw a similar gap on student forum posts: under style instructions alone Qwen-2.5-72B-Instruct kept the content but not the register, and the authors conclude that for non-mainstream registers in-context exemplars "convey information that instructions alone do not" (`SEAMS-2026`; the authors' reading of example outputs, not a controlled comparison; linking it to Reinhart is a Sepia reading). The venue corpus, not this skill, defines the target voice. When no corpus exists, the domain file's baseline applies.
 
 ## The checklist
 
