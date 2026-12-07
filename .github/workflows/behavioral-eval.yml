@@ -79,13 +79,16 @@ jobs:
           jq -r '.cases[] | .name as $c | .arms | to_entries[] |
             "\($c) [\(.key)] score=" +
             ((([.value[].score] | add / length * 100 | round) / 100) | tostring)' results.json
-          jq -r '.cases[].arms.with[].graders[] |
-            "  \(.name): passed=\(.passed) scored=\(.scored // true)"' results.json
-          # A failed run uploads no artifact, so print what the judge saw:
-          # each failing grader's votes and the text it judged. On
-          # 2026-12-05 (run 47547976816) reads-human failed 2 of 3 runs and
-          # the log could not say why.
+          jq -r '.cases[].arms.with[].graders[]? |
+            "  \(.name): passed=\(.passed) scored=\(if .scored == null then true else .scored end)"' results.json
+          # The job uploads no artifact, so print what the judge saw: for each
+          # grader that did not pass, in either arm, its votes and the text it
+          # judged (llm graders record only votes, not reasons). A baseline
+          # failure can print on a green run. Judged text is indented so a
+          # line of model output can never start with "::" and run as a
+          # workflow command. On 2026-12-05 (run 47547976816, attempt 1)
+          # reads-human failed 2 of 3 runs and the log showed only passed=false.
           jq -r '.cases[] | .name as $c | .arms | to_entries[] | .key as $a |
-            .value | to_entries[] | .key as $i | .value.graders[] |
-            select(.passed == false) |
-            "--- \($c) [\($a)] run \($i + 1): \(.name) failed (\(.explanation // "no explanation"))\n\(.evidence // "(no evidence recorded)")"' results.json
+            .value | to_entries[] | .key as $i | .value.graders[]? |
+            select(.passed != true) |
+            "--- \($c) [\($a)] run \($i + 1): \(.name) did not pass (\(.explanation // "no explanation"))\n    \((.evidence // "(no evidence recorded)") | gsub("\n"; "\n    "))"' results.json
